@@ -1,0 +1,111 @@
+
+
+*
+{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+body{
+ width:100vw;
+ height:100vh;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+  background-image: url("beach_sea_bg_dektop.jpg");
+ background-size: cover;
+ backdrop-filter: blur(4px);
+}
+
+form{
+  width:380px;
+  height:max-content;
+  background-color: rgb(255, 255, 255);
+  color:black;
+  border-radius: 10px;
+  padding:10px;
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  
+}
+
+.logo
+{
+  height:50px;
+  width:100px;
+}
+
+.title
+{
+  color:black;
+  font-weight:540;
+  font-size:15px;
+  font-family:serif;
+}
+
+input
+{
+  width:90%;
+  background-color:rgb(238, 234, 234);
+  outline:none;
+  border:none;
+  padding:5px;
+  border-radius:5px;
+}
+
+/* .password
+{
+  width:80%;
+  background-color:rgb(238, 234, 234);
+  outline:none;
+  border:none;
+  padding:5px;
+  border-radius:5px;
+} */
+
+h2, 
+p, 
+button, 
+input
+{
+  align-self: center;
+}
+
+span
+{
+width:95%;
+text-align: right;
+font-size: small;
+line-height: 2;
+}
+
+button
+{
+  width:90%;
+  padding:5px;
+  border-radius: 5px;
+  background-color: rgb(5, 158, 130);
+  color: white;
+  outline: none;
+  border: none;
+
+}
+
+p,a
+{
+  font-family:sans-serif;
+font-size: x-small;
+color: rgb(85, 85, 85);
+font-weight: 550;
+}
+a{
+  color:rgb(6, 145, 120);
+}
+
+
+
+
+

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 2 - kland </title>
+    
+    <style>
+        *
+        {
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            width:100vw; 
+            height:max-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img
+        {
+            width:98%;
+            height:10%;
+        }
+
+        .outer_container1
+        {
+            width:90%;
+            height:20%;
+            display: flex;
+            flex-direction: row;
+            justify-content: left;
+            align-items: center;
+            padding-left:10px;
+            position: absolute;
+            top:70%;
+            background-color:rgb(253, 249, 249);
+            gap:10px;
+            border-radius: 10px;
+        }
+        .profile_pic_container
+        {
+            width:100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+        }
+        .profile_img_icon
+        {
+            width:60px;
+            height: 80px;
+        }
+
+        .profile_details p
+        {
+            font-weight:bold;
+            color:rgb(120, 117, 117);
+        }
+
+
+
+
+        /* SECOND CONTAINER */
+        .outer_container2
+        {
+            width:90%;
+            height:max-content;
+            display: flex;
+            flex-direction: row;
+            justify-content: left;
+            border-radius: 10px; 
+            position:absolute;
+            top:95%;
+            gap:20px;
+
+       }
+       .menu
+       {
+        width:15%;
+        height:max-content;
+        background-color:rgb(245, 241, 241);
+        padding:10px;
+        line-height: 2;
+        border: 1px solid black;
+       }
+
+       .personal_details
+       {
+        width: 100%;
+        height:max-content;
+        border: 1px solid black;
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        align-content: left;
+
+       }
+
+
+       .outer_container1_1
+       {
+           width:100%;
+            height:max-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: left;
+            align-items: left;
+            background-color:rgb(253, 249, 249);
+            gap:10px;
+            border-radius: 10px;
+       }
+       .profile_pic_container1_1
+       {
+             width:100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: row;
+            justify-content: left;
+            align-items: left;
+            background-color: white;
+       }
+       .inner_container
+       {
+        display: flex;
+        justify-content: left;
+        align-items: left;
+       }
+       
+
+       form
+       {
+        width:100%;
+        height:max-content;
+        /* display: flex;
+        flex-direction: row;
+        justify-content: left;
+        align-items: left; */
+       }
+
+
+
+
+
+       
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <!-- background_picture -->
+    <img src="background_image.png" alt="">
+
+    <!-- first_content -->
+    <div class="outer_container1">
+            <div class="profile_pic_container"> 
+                <img class="profile_img_icon" src="" alt=""> 
+            </div>
+
+            <div class="profile_details">
+                <h1> test </h1>
+                <p> 7776853557 </p>
+                <p> test@yopmail.com </p>
+            </div>
+    </div>
+    
+
+    <!-- second content -->
+     <div class="outer_container2">
+        <div class="menu">
+            <a> Edit Profile </a>
+            <hr style="border:1px solid rgb(225, 222, 222)">
+            <a> FAQS </a>
+            <hr style="border:1px solid rgb(225, 222, 222)">
+            <a> Contact Us </a>
+            <hr style="border:1px solid rgb(225, 222, 222)">
+            <a> Delete Account </a>
+            <hr style="border:1px solid rgb(225, 222, 222)">
+            <a> Logout</a>
+        </div>
+
+        <div class="personal_details">
+            <h1>Personal Information</h1>
+
+           <div class="outer_container1_1">
+            <div class="inner_container">
+                <div class="profile_pic_container1_1" style="background-color:rgb(243, 240, 240)"> 
+                <img class="profile_img_icon" src="" alt=""> 
+            </div>
+
+            <div class="profile_details1_1">
+                <h1> test </h1>
+                <p> 7776853557 </p>
+                <p> test@yopmail.com </p>
+            </div>
+            </div>
+            
+            <form>
+            <label for="name"> First Name : </label>  
+            <input type="name" placeholder="test" style="width:30% ">
+            
+            <label for="name"> last Name : </label>  
+            <input type="name" placeholder="test" style="width:30% ">  <br><br>
+
+              <label for="email"> Email Address : </label>  
+            <input type="email" placeholder="test@yopmail.com" style="width:30% ">
+
+              <label for="number"> Phone Number : </label>  
+            <input type="telephone" placeholder="7776853557" style="width:30% "> <br><br>
+
+              <label for="number"> Old Password : </label>  
+            <input type="password" placeholder="old password" style="width:30% ">
+
+              <label for="number"> New Password : </label>  
+            <input type="password" placeholder="new password" style="width:30% "> <br><br>
+
+              <label for="number"> Confirm new password : </label>  
+            <input type="password" placeholder="confirm new password" style="width:30% ">
+
+
+        </form>
+         </div>
+        </div>
+     </div>
+     
+         
+
+    
+</body>
+</html>
